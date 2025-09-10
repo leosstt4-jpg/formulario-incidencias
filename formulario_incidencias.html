@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de incidencias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f0f0f0;
+            padding: 10px 20px;
+            border-bottom: 2px solid #ccc;
+        }
+        .logo {
+            height: 50px;
+        }
+        .nav {
+            display: flex;
+            gap: 15px;
+        }
+        .nav a {
+            text-decoration: none;
+            color: #000;
+            font-size: 14px;
+        }
+        .nav a:hover {
+            text-decoration: underline;
+        }
+        .title-bar {
+            background-color: #666;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .content {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            background-color: #f0f0f0;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .data-row span {
+            font-weight: bold;
+        }
+        .data-row div {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="https://www.oaxaca.gob.mx/honestidad/wp-content/uploads/sites/40/2023/12/honestidad.png" alt="Logo" class="logo">
+        <div class="nav">
+            <a href="#">Inicio</a>
+            <a href="#">Solicitar</a>
+            <a href="#">Descargar</a>
+            <a href="#">Contacto</a>
+            <a href="#">Aviso de privacidad</a>
+        </div>
+    </div>
+    <div class="title-bar">Datos de la Constancia</div>
+    <div class="content">
+        <div class="data-row">
+            <span>Número de folio de la constancia:</span>
+            <div>12345</div>
+        </div>
+        <div class="data-row">
+            <span>Fecha y hora de la solicitud:</span>
+            <div>02-09-2025 10:10:24</div>
+        </div>
+        <div class="data-row">
+            <span>Línea de captura:</span>
+            <div>1234567890123456789</div>
+        </div>
+        <div class="data-row">
+            <span>CURP:</span>
+            <div>TESL031026HOCLRNA9</div>
+        </div>
+        <div class="data-row">
+            <span>Resultado de la constancia:</span>
+            <div>CONSTANCIA DE NO INHABILITACIÓN</div>
+        </div>
+    </div>
+</body>
+</html>
